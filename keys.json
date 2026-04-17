@@ -1,0 +1,14 @@
+{
+  "keys": [
+    {
+      "key": "MEESHO-DEMO-KEY-2024",
+      "plan": "monthly",
+      "created": "2024-01-01T00:00:00.000Z",
+      "expiry": "2025-12-31T23:59:59.000Z",
+      "active": true,
+      "usedBy": null,
+      "usageCount": 0
+    }
+  ]
+}
+
